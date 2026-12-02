@@ -792,5 +792,20 @@
     "pinHash": "d0faac3096016ff498b4c73ebe463c3a2c08b7d7396f75e87fd97a29d1ddd4690835769adc93ea8be2676d756f462422bf5c41dd129d7700a679d6d9c918626a",
     "updatedAt": "2026-10-26T19:57:10.124Z"
   },
-  "tryons": []
+  "tryons": [
+    {
+      "id": "trymx6hd2xw0937fc",
+      "kind": "tryon",
+      "url": "/uploads/looks/trymx6hd2xw0937fc.webp",
+      "thumb": "/uploads/looks/trymx6hd2xw0937fc-sm.webp",
+      "photo": "/uploads/looks/trymx6hd2xw0937fc-photo.webp",
+      "itemId": "zohra",
+      "collectionId": "barat",
+      "itemName": "Sassy by ---znz--- Crimson Zardozi Lehenga",
+      "background": "Rose garden",
+      "quality": "4k",
+      "visitor": "67e1f7cbc984d6ebb2",
+      "createdAt": "2026-12-02T18:49:51.301Z"
+    }
+  ]
 }
