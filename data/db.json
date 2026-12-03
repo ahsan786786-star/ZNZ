@@ -714,6 +714,26 @@
   ],
   "leads": [
     {
+      "id": "lmx7vkfnbscqc2",
+      "type": "valuable_customer",
+      "name": "",
+      "contact": "banonargis463@gmail.com",
+      "message": "",
+      "page": "/look",
+      "createdAt": "2026-12-03T18:15:11.927Z",
+      "read": false
+    },
+    {
+      "id": "lmx7vkdjudcuh9",
+      "type": "valuable_customer",
+      "name": "",
+      "contact": "banonargis463@gmail.com",
+      "message": "",
+      "page": "/look",
+      "createdAt": "2026-12-03T18:15:09.210Z",
+      "read": false
+    },
+    {
       "id": "lmx7p7rqqmzj63",
       "type": "valuable_customer",
       "name": "",
