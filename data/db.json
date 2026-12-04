@@ -471,7 +471,7 @@
     },
     "live": {
       "show": true,
-      "floor": 7,
+      "floor": 17,
       "label": "browsing now"
     },
     "bgfx": {
