@@ -534,23 +534,7 @@
       "image": "/uploads/mvpfyxq3ee1dc028.webp",
       "banner": "",
       "description": "Ivory, pearl and blush — softly glowing walima couture.",
-      "items": [
-        {
-          "id": "aab",
-          "name": "Aab — Champagne Ivory",
-          "price": 210000,
-          "desc": "Champagne tissue gown with delicate gold zari. Understated, luminous walima couture.",
-          "images": [
-            "/assets/img/dresses/walima-4.webp"
-          ],
-          "thumbs": [
-            "/assets/img/dresses/walima-4-sm.webp"
-          ],
-          "order": 4,
-          "views": 13,
-          "tags": []
-        }
-      ],
+      "items": [],
       "video": ""
     },
     {
