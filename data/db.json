@@ -536,52 +536,6 @@
       "description": "Ivory, pearl and blush — softly glowing walima couture.",
       "items": [
         {
-          "id": "mahtab",
-          "name": "Mahtab — Ivory Pearl Gown",
-          "price": 178000,
-          "order": 1,
-          "desc": "Ivory organza gown with delicate gold thread work and pearl detailing, finished with a soft tulle dupatta.",
-          "images": [
-            "/assets/img/dresses/walima-1.webp",
-            "/assets/img/collections/walima.webp"
-          ],
-          "views": 12,
-          "tags": [
-            "walima",
-            "formal"
-          ]
-        },
-        {
-          "id": "sitara",
-          "name": "Sitara — Blush Pearl Gown",
-          "price": 168000,
-          "desc": "Blush gown with pearl and sequin hand work, softly flared hem and matching dupatta.",
-          "images": [
-            "/assets/img/dresses/walima-2.webp"
-          ],
-          "thumbs": [
-            "/assets/img/dresses/walima-2-sm.webp"
-          ],
-          "order": 2,
-          "views": 21,
-          "tags": []
-        },
-        {
-          "id": "nazm",
-          "name": "Nazm — Golden Ivory Gown",
-          "price": 195000,
-          "desc": "Ivory gown with gold thread work and a tulle dupatta that catches the light.",
-          "images": [
-            "/assets/img/dresses/walima-3.webp"
-          ],
-          "thumbs": [
-            "/assets/img/dresses/walima-3-sm.webp"
-          ],
-          "order": 3,
-          "views": 7,
-          "tags": []
-        },
-        {
           "id": "aab",
           "name": "Aab — Champagne Ivory",
           "price": 210000,
