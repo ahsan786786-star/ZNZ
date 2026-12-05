@@ -534,7 +534,33 @@
       "image": "/uploads/mvpfyxq3ee1dc028.webp",
       "banner": "",
       "description": "Ivory, pearl and blush — softly glowing walima couture.",
-      "items": [],
+      "items": [
+        {
+          "id": "imxa4zomabaacl",
+          "name": "Feroza by znz",
+          "price": 0,
+          "desc": "The stunning outfit by znz is totally hand made with unique work or naqshi dabka and pearls crystals with tail dopatta. The work is on net fabric and iner with silk. Also customisable with maxi. Color customisation also available",
+          "images": [
+            "/uploads/mxa4y2wf64fc52bc.webp",
+            "/uploads/mxa4ydej5caca31c.webp",
+            "/uploads/mxa4yoqtca4bcdba.webp",
+            "/uploads/mxa4yzul91ff2794.webp",
+            "/uploads/mxa4zacn5a46e5a6.webp"
+          ],
+          "thumbs": [
+            "/uploads/mxa4y2wf64fc52bc-sm.webp",
+            "/uploads/mxa4ydej5caca31c-sm.webp",
+            "/uploads/mxa4yoqtca4bcdba-sm.webp",
+            "/uploads/mxa4yzul91ff2794-sm.webp",
+            "/uploads/mxa4zacn5a46e5a6-sm.webp"
+          ],
+          "video": "",
+          "order": 1,
+          "views": 0,
+          "tags": [],
+          "createdAt": "2026-12-05T08:14:32.291Z"
+        }
+      ],
       "video": ""
     },
     {
