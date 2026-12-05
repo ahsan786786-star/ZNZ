@@ -522,6 +522,39 @@
             "/uploads/mvphexr63575c2d8-sm.webp"
           ],
           "video": ""
+        },
+        {
+          "id": "imxa6iazddwdhz",
+          "name": "Laal e Noor by Z&Z",
+          "price": 0,
+          "desc": "Embroidery with hand embalishment on net fabric with silk inner",
+          "images": [
+            "/uploads/mxa6epyp6393b379.webp",
+            "/uploads/mxa6f2pzf0bf3a07.webp",
+            "/uploads/mxa6fe84a835484e.webp",
+            "/uploads/mxa6g84of75b22dc.webp",
+            "/uploads/mxa6gjytd07fac18.webp",
+            "/uploads/mxa6gwgne06de813.webp",
+            "/uploads/mxa6h9iacb91f6b1.webp",
+            "/uploads/mxa6hl5n5437c5a2.webp",
+            "/uploads/mxa6hwf39605c2a8.webp"
+          ],
+          "thumbs": [
+            "/uploads/mxa6epyp6393b379-sm.webp",
+            "/uploads/mxa6f2pzf0bf3a07-sm.webp",
+            "/uploads/mxa6fe84a835484e-sm.webp",
+            "/uploads/mxa6g84of75b22dc-sm.webp",
+            "/uploads/mxa6gjytd07fac18-sm.webp",
+            "/uploads/mxa6gwgne06de813-sm.webp",
+            "/uploads/mxa6h9iacb91f6b1-sm.webp",
+            "/uploads/mxa6hl5n5437c5a2-sm.webp",
+            "/uploads/mxa6hwf39605c2a8-sm.webp"
+          ],
+          "video": "/uploads/video/mxa6bi8jb4d033.mp4",
+          "order": 2,
+          "views": 0,
+          "tags": [],
+          "createdAt": "2026-12-05T08:57:00.697Z"
         }
       ],
       "video": ""
